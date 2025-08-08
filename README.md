@@ -10,19 +10,6 @@ A Django REST Framework backend for healthcare management with JWT authenticatio
 - PostgreSQL database
 - Environment variable configuration
 
-## API Endpoints
-
-# Healthcare Backend API
-
-This project is a backend system for healthcare management built with Django REST Framework and PostgreSQL. It provides secure user authentication and CRUD operations for patients, doctors, and patient-doctor mappings.
-
-## Features
-- User registration and login (JWT)
-- Patient management
-- Doctor management
-- Patient-Doctor mapping
-
-
 ## Setup
 1. Clone the repository and navigate to the project folder.
 2. Create and activate a virtual environment:
@@ -118,19 +105,6 @@ This project is a backend system for healthcare management built with Django RES
 ## Authentication
 Use the JWT `access` token in the `Authorization: Bearer <token>` header for all authenticated endpoints.
 
-## PostgreSQL Setup
-Run these commands in your PostgreSQL shell:
-
-```sql
-sudo -u postgres psql
-CREATE DATABASE your-database-name;
-CREATE USER your-database-user WITH PASSWORD 'your-database-password';
-GRANT ALL PRIVILEGES ON DATABASE your-database-name TO your-database-user;
-\c your-database-name
-GRANT ALL PRIVILEGES ON SCHEMA public TO your-database-user;
-
-ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT ALL ON TABLES TO your-database-user;
-```
-
 ## License
+
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
