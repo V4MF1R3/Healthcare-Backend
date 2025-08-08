@@ -80,12 +80,12 @@ A Django REST Framework backend for healthcare management with JWT authenticatio
    - `age` (integer, required)
    - `gender` (string, required)
 
-### Doctor Management
-- `POST /api/doctors/` — Add a new doctor (Authenticated)
+### Doctor Management (Authenticated)
+- `POST /api/doctors/` — Add a new doctor
    **Parameters:**
    - `name` (string, required)
    - `specialization` (string, required)
-- `PUT /api/doctors/<id>/` — Update doctor details (Authenticated)
+- `PUT /api/doctors/<id>/` — Update doctor details
    **Parameters:**
    - `name` (string, required)
    - `specialization` (string, required)
@@ -102,9 +102,7 @@ A Django REST Framework backend for healthcare management with JWT authenticatio
    **Parameters:**
    - `id` (integer, required, in URL)
 
-## Authentication
-Use the JWT `access` token in the `Authorization: Bearer <token>` header for all authenticated endpoints.
-
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
